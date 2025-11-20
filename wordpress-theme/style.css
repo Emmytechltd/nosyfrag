@@ -1,0 +1,19 @@
+/*
+Theme Name: Nosyfrag
+Theme URI: https://nosyfrag.com
+Description: Modern elegant e-commerce theme for luxury products - Furniture, Tables, Scented Candles & Perfumes
+Version: 1.0.0
+Author: Nosyfrag
+Author URI: https://nosyfrag.com
+License: GPL v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nosyfrag
+Domain Path: /languages
+Tags: e-commerce, woocommerce, luxury, elegant, responsive, mobile-friendly
+Requires at least: 5.0
+Requires PHP: 7.4
+*/
+
+/* Import Main Styles */
+@import url('assets/css/style.css');
+@import url('assets/css/responsive.css');

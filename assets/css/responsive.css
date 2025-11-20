@@ -1,0 +1,368 @@
+/* Responsive Design Breakpoints */
+
+@media screen and (max-width: 1200px) {
+    .container {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .shop-container {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-sidebar {
+        grid-column: 1;
+        margin-bottom: 30px;
+    }
+
+    .product-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-grid,
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary,
+    .checkout-summary {
+        position: relative;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /* Header adjustments */
+    .header-top {
+        display: none;
+    }
+
+    .header-main .container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .main-nav {
+        order: 4;
+        width: 100%;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        display: none;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    /* Hero banner */
+    .hero-banner {
+        height: 500px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    /* Categories */
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Products */
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+    }
+
+    .product-image-wrapper {
+        height: 200px;
+    }
+
+    /* Tables */
+    .cart-table {
+        font-size: 12px;
+    }
+
+    .product-cell {
+        flex-direction: column;
+    }
+
+    /* Page header */
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    /* About page */
+    .about-mission {
+        grid-template-columns: 1fr;
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Contact page */
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    /* Header */
+    .logo {
+        font-size: 24px;
+    }
+
+    .tagline {
+        font-size: 10px;
+    }
+
+    .cart-icon {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    /* Hero */
+    .hero-banner {
+        height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+    }
+
+    /* Sections */
+    .intro-content h2,
+    .categories-section h2,
+    .featured-products-section h2,
+    .testimonials-section h2,
+    .page-header h1 {
+        font-size: 24px;
+    }
+
+    /* Categories */
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Products grid */
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-image-wrapper {
+        height: 150px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 14px;
+    }
+
+    .product-price {
+        font-size: 16px;
+    }
+
+    /* Cart adjustments */
+    .cart-table {
+        font-size: 11px;
+    }
+
+    .cart-table th,
+    .cart-table td {
+        padding: 8px 5px;
+    }
+
+    .cart-product-image {
+        width: 50px;
+        height: 50px;
+    }
+
+    .quantity-input {
+        width: 70px;
+    }
+
+    .quantity-input input {
+        width: 25px;
+    }
+
+    /* Checkout */
+    .checkout-summary {
+        grid-column: 1;
+        order: 2;
+    }
+
+    .checkout-form {
+        order: 1;
+    }
+
+    /* About stats */
+    .about-stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .stat h3 {
+        font-size: 28px;
+    }
+
+    /* Team */
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Values */
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contact */
+    .contact-grid {
+        gap: 30px;
+    }
+
+    .map-section {
+        margin-top: 40px;
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+
+    /* Buttons */
+    .btn-block {
+        width: 100%;
+    }
+
+    .payment-options {
+        gap: 12px;
+    }
+
+    /* Newsletter */
+    .newsletter-form {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+    }
+
+    /* Forms */
+    .price-inputs {
+        flex-direction: column;
+    }
+
+    .price-inputs input {
+        width: 100%;
+    }
+}
+
+/* Tablet Portrait (600px - 768px) */
+@media screen and (min-width: 600px) and (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Large screens (1600px+) */
+@media screen and (min-width: 1600px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+/* Print styles */
+@media print {
+    .header,
+    .footer,
+    .nav-toggle,
+    .cart-icon {
+        display: none !important;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    body {
+        background: white;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .product-overlay {
+        opacity: 1;
+    }
+
+    button, a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --accent-light: #2a2a2a;
+        --text-dark: #e0e0e0;
+        --text-light: #b0b0b0;
+        --border-color: #444;
+    }
+
+    body {
+        background: #1a1a1a;
+    }
+
+    .summary-box,
+    .value-card,
+    .team-member,
+    .info-card,
+    .testimonial-card {
+        background: #2a2a2a;
+        color: var(--text-dark);
+    }
+}
